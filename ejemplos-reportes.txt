@@ -1,0 +1,17 @@
+Ejemplo numero 1:Problemas de Movilidad
+Este reporte ilustra cómo un ciudadano podría notificar un fallo en la infraestructura vial que requiere
+atención inmediata por parte de las autoridades de tránsito.
+
+JSON:{
+  "tipo": "Movilidad",
+  "descripcion": "Semáforo averiado en la intersección de la Calle 10 con Carrera 4. Todas las luces están apagadas y se está generando un alto riesgo de accidentes."
+}
+
+Ejemplo numero 2:Mantenimiento de Espacios Públicos
+Este caso muestra un reporte enfocado en el cuidado del medio ambiente y la sanidad
+urbana, alertando al área encargada de la recolección de residuos.
+
+JSON:{
+  "tipo": "Medio Ambiente",
+  "descripcion": "Acumulación masiva de basuras y escombros en la esquina sureste del parque central. Hay malos olores y se está obstruyendo el paso peatonal."
+}

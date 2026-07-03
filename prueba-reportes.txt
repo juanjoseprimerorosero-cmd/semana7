@@ -1,0 +1,9 @@
+Al momento de usar el JSON para consultar los reportes, nos dan esta informacion:
+
+[
+  {
+    "id": 1,
+    "tipo": "Infraestructura",
+    "descripcion": "Daño en alumbrado público"
+  }
+]
